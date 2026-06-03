@@ -1,31 +1,51 @@
-import { createRouter, createWebHistory } from '@ionic/vue-router';
-import { RouteRecordRaw } from 'vue-router';
-import TabsPage from '../views/TabsPage.vue'
+import { createRouter, createWebHistory } from '@ionic/vue-router'
 
-const routes: Array<RouteRecordRaw> = [
+import LoginPage from '@/views/auth/LoginPage.vue'
+import RegisterPage from '@/views/auth/RegisterPage.vue'
+import ResetPasswordPage from '@/views/auth/ResetPasswordPage.vue'
+
+import TabsPage from '@/views/TabsPage.vue'
+
+const routes = [
   {
     path: '/',
-    redirect: '/tabs/tab1'
+    redirect: '/login'
   },
+
   {
-    path: '/tabs/',
+    path: '/login',
+    component: LoginPage
+  },
+
+  {
+    path: '/register',
+    component: RegisterPage
+  },
+
+  {
+    path: '/reset-password',
+    component: ResetPasswordPage
+  },
+
+  {
+    path: '/tabs',
     component: TabsPage,
     children: [
       {
         path: '',
-        redirect: '/tabs/tab1'
+        redirect: '/tabs/album'
       },
       {
-        path: 'tab1',
-        component: () => import('@/views/Tab1Page.vue')
+        path: 'album',
+        component: () => import('@/views/AlbumPage.vue')
       },
       {
-        path: 'tab2',
-        component: () => import('@/views/Tab2Page.vue')
+        path: 'collection',
+        component: () => import('@/views/CollectionPage.vue')
       },
       {
-        path: 'tab3',
-        component: () => import('@/views/Tab3Page.vue')
+        path: 'profile',
+        component: () => import('@/views/ProfilePage.vue')
       }
     ]
   }
