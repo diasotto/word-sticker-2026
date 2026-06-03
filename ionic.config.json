@@ -1,0 +1,7 @@
+{
+  "name": "word-sticker-2026",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "vue-vite"
+}
