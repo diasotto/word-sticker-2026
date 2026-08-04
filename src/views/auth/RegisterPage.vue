@@ -73,9 +73,8 @@ const password = ref('')
 
 const { register } = useAuth()
 
-function handleRegister() {
-
-  const success = register(
+async function handleRegister() {
+  const success = await register(
     name.value,
     email.value,
     password.value

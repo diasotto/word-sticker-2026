@@ -24,6 +24,30 @@
         </IonTabButton>
 
         <IonTabButton
+          tab="achievements"
+          href="/tabs/achievements"
+        >
+          <IonIcon :icon="medalOutline" />
+          <IonLabel>Conquistas</IonLabel>
+        </IonTabButton>
+
+        <IonTabButton
+          tab="stats"
+          href="/tabs/stats"
+        >
+          <IonIcon :icon="barChartOutline" />
+          <IonLabel>Estatísticas</IonLabel>
+        </IonTabButton>
+
+        <IonTabButton
+          tab="about"
+          href="/tabs/about"
+        >
+          <IonIcon :icon="informationCircleOutline" />
+          <IonLabel>Sobre</IonLabel>
+        </IonTabButton>
+
+        <IonTabButton
           tab="profile"
           href="/tabs/profile"
         >
@@ -52,6 +76,9 @@ import {
 import {
   trophyOutline,
   starOutline,
+  medalOutline,
+  barChartOutline,
+  informationCircleOutline,
   personOutline
 } from 'ionicons/icons'
 </script>

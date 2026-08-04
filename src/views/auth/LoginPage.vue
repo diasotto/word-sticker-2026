@@ -70,9 +70,8 @@ const password = ref('')
 
 const { login } = useAuth()
 
-function handleLogin() {
-
-  const success = login(
+async function handleLogin() {
+  const success = await login(
     email.value,
     password.value
   )

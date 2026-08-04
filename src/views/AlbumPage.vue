@@ -43,7 +43,7 @@
 </template>
 
 <script setup lang="ts">
-
+import { onMounted } from 'vue'
 import {
   IonPage,
   IonContent,
@@ -57,13 +57,20 @@ import AppHeader from '@/components/AppHeader.vue'
 import StickerList from '@/components/StickerList.vue'
 
 import { useAlbum } from '@/composables/useAlbum'
+import { useAuth } from '@/composables/useAuth'
 
+const { initialize } = useAuth()
 const {
   search,
   filter,
   filteredStickers,
   collectedCount,
-  toggleCollected
+  toggleCollected,
+  loadStickers
 } = useAlbum()
 
+onMounted(async () => {
+  await initialize()
+  await loadStickers()
+})
 </script>

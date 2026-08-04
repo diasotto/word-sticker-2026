@@ -44,6 +44,18 @@ const routes = [
         component: () => import('@/views/CollectionPage.vue')
       },
       {
+        path: 'achievements',
+        component: () => import('@/views/AchievementsPage.vue')
+      },
+      {
+        path: 'stats',
+        component: () => import('@/views/StatsPage.vue')
+      },
+      {
+        path: 'about',
+        component: () => import('@/views/AboutPage.vue')
+      },
+      {
         path: 'profile',
         component: () => import('@/views/ProfilePage.vue')
       }
